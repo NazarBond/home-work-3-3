@@ -1,0 +1,14 @@
+[
+  {
+    "id": "1",
+    "type": "invoice",
+    "amount": "125",
+    "currency": "USD"
+  },
+  {
+    "id": "2",
+    "type": "payment",
+    "amount": "80",
+    "currency": "EUR"
+  }
+]

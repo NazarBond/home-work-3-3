@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "name": "Mango",
+    "avatar": "https://cdn-icons-png.flaticon.com/512/1077/1077012.png",
+    "isOnline": true
+  },
+  {
+    "id": 2,
+    "name": "Poly",
+    "avatar": "https://cdn-icons-png.flaticon.com/512/1077/1077012.png",
+    "isOnline": false
+  }
+]

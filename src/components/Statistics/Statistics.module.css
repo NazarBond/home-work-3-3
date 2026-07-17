@@ -1,0 +1,18 @@
+.statistics{
+    width:500px;
+    margin:30px auto;
+    text-align:center;
+}
+
+.list{
+    display:flex;
+    list-style:none;
+    padding:0;
+}
+
+.item{
+    flex:1;
+    padding:20px;
+    background:#5ac8fa;
+    color:white;
+}

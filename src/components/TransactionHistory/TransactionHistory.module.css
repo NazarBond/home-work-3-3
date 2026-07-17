@@ -1,0 +1,17 @@
+.table{
+    width:700px;
+    margin:30px auto;
+    border-collapse:collapse;
+}
+
+.table th,
+.table td{
+    border:1px solid #ccc;
+    padding:10px;
+    text-align:center;
+}
+
+.table th{
+    background:#00bcd4;
+    color:white;
+}
